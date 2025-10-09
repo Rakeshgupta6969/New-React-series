@@ -1,7 +1,12 @@
-
-function App() {
+import First from "./First"
+function App() { // here give the feature of the html through the java script.
   return (
-    <h1>Hello this is Rakesh gupta</h1>
+         
+
+          <>
+         <First/>
+        <h2>this is the react App which in the app.js file </h2>           
+         </>
     
   );
 }

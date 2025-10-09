@@ -1,13 +1,17 @@
 
 
-
+   import First from "./First"
 function App() {
 
 
   return (
-    <>
-    <h1>hello</h1>
-    </>
+   <>
+     <First/>
+
+      <p>this is the my first para of the react app</p>
+
+     </>
+   
   )
 }
 
